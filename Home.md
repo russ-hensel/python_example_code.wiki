@@ -35,3 +35,4 @@ using black or something similar for more standard formatting.
 This project is open to contributions from others, contact me.
 
 *[[Code Quality]]
+*[[Number of Files]]

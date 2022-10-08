@@ -7,16 +7,29 @@ a bit of an mess.
 For years I have explored Python with files of example code. 
 The idea is that they will:
 
-Serve as reminders as to syntax.
-Illustrate pythonic ways of coding.
-Validate that the code works.
-Make it easy to link cause (code) to effect ( output )
+* Serve as reminders as to syntax.
+* Illustrate pythonic ways of coding.
+* Validate that the code works.
+* Make it easy to link cause (code) to effect ( output )
 
-Each file has many examples, normally a type ( ex: string ) or
-a function ( ex: introspection ) packaged into a function
-so that the example can be turned on/off with a commenting
-of the function call.
+Each file has many examples, often a type ( ex: strings in ex_string.py ) or
+a functional area ( ex: introspection in ex_introspection.py )  
+each module consists of a number of functions with some examples
+in each function.
+You can call or not call the function making it easy to turn the
+the example on/off with a commenting of the function call.
 
 See ex_strings.py for an example ( code for working with strings )
 
-Example 
+Note that there are some helper code in ex_helpers.py that are used
+in almost all examples to clarify what is running and what the
+code is showing.
+
+I do have a style and coding standards for the examples, this
+is not yet written up.
+
+Note: my formatting does not follow generally accepted
+practices.  If others get involved I would consider
+using black or something similar for more standard formatting.
+
+This project is open to contributions from others, contact me.

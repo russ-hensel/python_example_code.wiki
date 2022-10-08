@@ -33,3 +33,5 @@ practices.  If others get involved I would consider
 using black or something similar for more standard formatting.
 
 This project is open to contributions from others, contact me.
+
+*[[Code Quality]]

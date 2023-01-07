@@ -1,8 +1,13 @@
 Welcome to the python_example_code wiki!
 
 This code is very preliminary with only a few examples.
-I have modified my approach to these files, and have created
-a bit of an mess.
+I have keep modifying my approach to these files, and have created
+a bit of an mess.  I often stop working on an example when I have
+what I need for some project.  Sometimes I will work on an example
+to just improve it.  The overall result is code that I am reluctant
+to share because I cannot really be proud of it.  That said this 
+repository has just a few of the files that suck less.  I have many more
+if you are interested in an area I will add whatever I have so far.
 
 For years I have explored Python with files of example code. 
 The idea is that they will:
@@ -32,7 +37,7 @@ Note: my formatting does not follow generally accepted
 practices.  If others get involved I would consider
 using black or something similar for more standard formatting.
 
-This project is open to contributions from others, contact me.
+This project is open to contributions from others, but please contact me first.
 
 *[[Code Quality]]
 *[[Number of Files]]

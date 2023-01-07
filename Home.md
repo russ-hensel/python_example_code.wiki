@@ -39,7 +39,6 @@ using black or something similar for more standard formatting.
 
 This project is open to contributions from others, but please contact me first.
 
-*[[Code Quality]]
-*[[Number of Files]]
-
-*[[Environment]]
+* [[Code Quality]]
+* [[Number of Files]]
+* [[Environment]]

@@ -9,3 +9,10 @@ projects.  So the code is not cleaned up.  From time to time I do a clean up
 operation.  I have been surprised at how long this can take, so it is not done
 enough.  Some of the code is very old from when I knew less and coded differently.
 So it is what it is, over time it should get better.
+
+Things I know are bad: ( you need not tell me )
+* Incomplete
+* Wrong
+* Scratch comments
+* Reference to my computer or files not in the repository
+* My formatting ( about pep -8 ) but I like it.  If you do not run black on it

@@ -45,6 +45,8 @@ Note: my formatting does not follow generally accepted practices see [[Coding St
 
 This project is open to contributions from others, I would love this, but please contact me first.
 
+* [[How to Use]]
 * [[Code Quality]]
 * [[Number of Files]]
 * [[Environment]]
+

@@ -30,11 +30,18 @@ Note that there are some helper code in ex_helpers.py that are used
 in almost all examples to clarify what is running and what the
 code is showing.
 
+When I started writing these files was really easy:
+* Run into a issue in "real code"
+* bang out something in an example till it "works"
+* Transfer what was learned to "real code"
+
+It did not take long.
+
+Cleaning up the code to share, on the other hand has been tedious.  Sort of like taking a prototype to production.  So I am now sharing stuff that still needs a lot of work ( want to contribute? ).
+
 Starting to work on coding standards for the examples [[Coding Standards for Examples]]
 
-Note: my formatting does not follow generally accepted
-practices.  If others get involved I would consider
-using black or something similar for more standard formatting.
+Note: my formatting does not follow generally accepted practices see [[Coding Standards for Examples]]  
 
 This project is open to contributions from others, I would love this, but please contact me first.
 

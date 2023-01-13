@@ -30,8 +30,7 @@ Note that there are some helper code in ex_helpers.py that are used
 in almost all examples to clarify what is running and what the
 code is showing.
 
-I do have a style and coding standards for the examples, this
-is not yet written up.
+Starting to work on coding standards for the examples [[Coding Standards for Examples]]
 
 Note: my formatting does not follow generally accepted
 practices.  If others get involved I would consider

@@ -36,7 +36,7 @@ Note: my formatting does not follow generally accepted
 practices.  If others get involved I would consider
 using black or something similar for more standard formatting.
 
-This project is open to contributions from others, but please contact me first.
+This project is open to contributions from others, I would love this, but please contact me first.
 
 * [[Code Quality]]
 * [[Number of Files]]

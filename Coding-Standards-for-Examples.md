@@ -8,6 +8,7 @@ I do not use pep 8 coding standards for white space, I do not plan to change thi
 * Some helpers are in a file ex_helpers.py and are used over and over, one for example uses eval to print the code and show the result.
 * ex_ functions should not be very long as this can quickly become confusing.
 * ex_ functions should not use complex code unless it is an example of that code.  eval_and_print in ex_helpers is a bit more advanced than I like, but it is just too useful.
+* ex_ functions do not have doc strings because they start with a print that is in effect the doc string.
 
 ### Naming
 Use good name like "real" code.  f is not a file, even file may be problematic as is it a file handle, a file name, or perhaps even a path object.
